@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>GAME</title>
+  </head>
+  <body>
+    <P>Rock Paper Scissors</P>
+
+    <button onclick="
+    pickcomputerchoice()
+
+     let result = '';
+     if (computerChoice === 'Rock') {
+      result = 'Tie.';
+     } else if (computerChoice === 'Paper') {
+      result = 'You win';
+     } else if (computerChoice === 'Scissors') {
+      result = 'you loose';
+     }
+
+     alert(`You picked rock, computer picked ${computerChoice} so ${result}`);
+    ">Rock</button>
+
+    <button onclick="
+   pickcomputerchoice()
+
+     let result = '';
+     if (computerChoice === 'Rock') {
+      result = 'You win.';
+     } else if (computerChoice === 'Paper') {
+      result = 'tie';
+     } else if (computerChoice === 'Scissors') {
+      result = 'you loose';
+     }
+
+     alert(`You picked Paper, computer picked ${computerChoice} so ${result}`);
+    ">Paper</button>
+
+    <button onclick="
+    pickcomputerchoice()
+
+     let result = '';
+     if (computerChoice === 'Rock') {
+      result = 'You win.';
+     } else if (computerChoice === 'Paper') {
+      result = 'You loose';
+     } else if (computerChoice === 'Scissors') {
+      result = 'Tie.';
+     }
+
+     alert(`You picked Scissors, computer picked ${computerChoice} so ${result}`);
+    ">Scissors</button>
+
+    <script>
+    let computerChoice = '';
+        function pickcomputerchoice() {
+          const randomNumber = Math.random();
+      if (randomNumber >= 0 && randomNumber < 1 / 3) {
+        computerChoice = 'Rock';
+      } else if(randomNumber >= 1/3 && randomNumber <2 / 3) {
+        computerChoice = 'Paper';
+      } else if(randomNumber >= 2/3 && randomNumber < 3) {
+        computerChoice = 'Scissors';
+      }
+      console.log(computerChoice);
+     }
+    </script>
+  </body>
+</html>

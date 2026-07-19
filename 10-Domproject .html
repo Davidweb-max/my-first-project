@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Dom project</title>
+    <link rel ="stylesheet" href="styles/10-Domproject.css"/>
+  </head>
+  <body>
+    <p>YouTube Subcribe Button</p>
+    <button class="js-subscribe-button subscribe-button" onclick="
+    subscribe();
+    ">  Subscribe</button>
+
+    <p>Amazon Shipping Calculator</p>
+    <input type = "number" placeholder = "cost of order"  class = "js-cost cost-input" onkeydown="
+    handleCostkeydown (event);"/>
+    <button class="calculate-button" onclick = "
+    calculatetotalcost ();
+    ">Calculate</button>
+    <p class = "js-totalcost"></p>
+    
+    <script src="scripts/10-Domproject.js">
+    </script>
+  </body>
+</html>
